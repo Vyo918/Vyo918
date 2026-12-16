@@ -94,4 +94,12 @@ Probed and documented isolation, routing and security for running several coding
 | **2025** | NSTC undergraduate research grant for StyleVision |
 | **2025–26** | DocAgent, an LLM documentation generator (two-person team). My part: dependency parser, code chunking, embeddings and retrieval on Qdrant |
 
+## 🐍 Contributions
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Vyo918/Vyo918/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Vyo918/Vyo918/output/github-snake.svg" />
+  <img alt="A snake eating my contribution graph" src="https://raw.githubusercontent.com/Vyo918/Vyo918/output/github-snake.svg" />
+</picture>
+
 <div align="center"><sub>Every line here traces to a commit, a certificate or a paper.</sub></div>
